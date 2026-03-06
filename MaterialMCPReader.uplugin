@@ -1,0 +1,18 @@
+{
+    "FileVersion": 3,
+    "Version": 1,
+    "VersionName": "0.1.0",
+    "FriendlyName": "Material MCP Reader",
+    "Description": "C++ companion plugin for unreal-material MCP server. Provides native expression iteration, property reflection, graph serialization, and preview rendering.",
+    "Category": "Editor",
+    "CreatedBy": "Leviathan Team",
+    "CanContainContent": false,
+    "IsBetaVersion": true,
+    "Modules": [
+        {
+            "Name": "MaterialMCPReader",
+            "Type": "Editor",
+            "LoadingPhase": "Default"
+        }
+    ]
+}
